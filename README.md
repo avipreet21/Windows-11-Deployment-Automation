@@ -19,7 +19,7 @@ with AI assistance to streamline the deployment process.
 - Automated Windows 11 installation
 - Automatic GPT disk partitioning and formatting
 - Automated operating system configuration
-- Local administrator account provisioning
+- Interactive account provisioning for improved security
 - Automatic computer naming
 - Automated regional and language settings
 - Optional hardware compatibility configurations
@@ -41,7 +41,7 @@ flowchart TD
     B --> C[Boot from USB]
     C --> D[Automated Disk Partitioning]
     D --> E[Windows 11 Installation]
-    E --> F[System Configuration]
+    E --> F[Interactive Account Setup]
     F --> G[Account Provisioning]
     G --> H[Deployment Verification]
 ```
