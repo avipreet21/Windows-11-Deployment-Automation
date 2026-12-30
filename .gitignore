@@ -1,0 +1,23 @@
+# Private deployment configurations
+Autounattend.local.xml
+Autounattend.private.xml
+unattend.local.xml
+
+# Credentials
+.env
+.env.*
+*.key
+*.pfx
+
+# Installation media
+*.iso
+*.wim
+*.esd
+
+# Deployment logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
